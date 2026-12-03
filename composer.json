@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/owlanguageredirect",
+    "description": "owLanguageRedirect is a template operator which allows to redirect to the user favorite language.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/OWLanguageRedirect",
+    "authors": [
+        {
+            "name": "Open-Wide",
+            "homepage": "https://github.com/Open-Wide",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/OWLanguageRedirect/issues",
+        "source": "https://github.com/se7enxweb/OWLanguageRedirect"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "OWLanguageRedirect",
+        "exponential-extension-name": "OWLanguageRedirect",
+        "ezpublish-legacy-extension-name": "OWLanguageRedirect"
+    }
+}
